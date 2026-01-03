@@ -1,0 +1,1 @@
+console.log('primeira versção do arquivo js');
